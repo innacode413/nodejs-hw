@@ -1,0 +1,12 @@
+{
+  "name": "generics-hw",
+  "version": "1.0.0",
+  "description": "Generics homework",
+  "main": "generics.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
