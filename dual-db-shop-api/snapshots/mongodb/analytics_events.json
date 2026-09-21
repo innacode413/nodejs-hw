@@ -1,0 +1,2465 @@
+[
+  {
+    "_id": "6ab14974d529d09415ee144d",
+    "event": "user_registered",
+    "endpoint": "POST /users/register",
+    "timestamp": "2026-09-21T15:12:52.030Z",
+    "durationMs": 61,
+    "account": {
+      "user_id": 1,
+      "email": "olena@shop.com",
+      "is_owner": false
+    },
+    "registration": {
+      "email_domain": "shop.com",
+      "has_initial_settings": true
+    },
+    "request_meta": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0",
+      "body_keys": [
+        "email",
+        "password"
+      ]
+    },
+    "outcome": {
+      "status_code": 201,
+      "success": true
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee144e",
+    "event": "login_attempt",
+    "endpoint": "POST /users/login",
+    "timestamp": "2026-09-21T15:12:52.085Z",
+    "durationMs": 48,
+    "credentials": {
+      "email": "olena@shop.com",
+      "email_domain": "shop.com"
+    },
+    "security": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0",
+      "password_field_present": true
+    },
+    "attempt": {
+      "success": true,
+      "reason": null,
+      "token_issued": true,
+      "user_id": 1
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee144f",
+    "event": "user_registered",
+    "endpoint": "POST /users/register",
+    "timestamp": "2026-09-21T15:12:52.138Z",
+    "durationMs": 51,
+    "account": {
+      "user_id": 2,
+      "email": "taras@shop.com",
+      "is_owner": false
+    },
+    "registration": {
+      "email_domain": "shop.com",
+      "has_initial_settings": true
+    },
+    "request_meta": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0",
+      "body_keys": [
+        "email",
+        "password"
+      ]
+    },
+    "outcome": {
+      "status_code": 201,
+      "success": true
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1450",
+    "event": "login_attempt",
+    "endpoint": "POST /users/login",
+    "timestamp": "2026-09-21T15:12:52.193Z",
+    "durationMs": 46,
+    "credentials": {
+      "email": "taras@shop.com",
+      "email_domain": "shop.com"
+    },
+    "security": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0",
+      "password_field_present": true
+    },
+    "attempt": {
+      "success": true,
+      "reason": null,
+      "token_issued": true,
+      "user_id": 2
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1451",
+    "event": "user_registered",
+    "endpoint": "POST /users/register",
+    "timestamp": "2026-09-21T15:12:52.244Z",
+    "durationMs": 47,
+    "account": {
+      "user_id": 3,
+      "email": "maria@shop.com",
+      "is_owner": false
+    },
+    "registration": {
+      "email_domain": "shop.com",
+      "has_initial_settings": true
+    },
+    "request_meta": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0",
+      "body_keys": [
+        "email",
+        "password"
+      ]
+    },
+    "outcome": {
+      "status_code": 201,
+      "success": true
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1452",
+    "event": "login_attempt",
+    "endpoint": "POST /users/login",
+    "timestamp": "2026-09-21T15:12:52.292Z",
+    "durationMs": 44,
+    "credentials": {
+      "email": "maria@shop.com",
+      "email_domain": "shop.com"
+    },
+    "security": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0",
+      "password_field_present": true
+    },
+    "attempt": {
+      "success": true,
+      "reason": null,
+      "token_issued": true,
+      "user_id": 3
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1453",
+    "event": "user_registered",
+    "endpoint": "POST /users/register",
+    "timestamp": "2026-09-21T15:12:52.345Z",
+    "durationMs": 50,
+    "account": {
+      "user_id": 4,
+      "email": "ihor@shop.com",
+      "is_owner": false
+    },
+    "registration": {
+      "email_domain": "shop.com",
+      "has_initial_settings": true
+    },
+    "request_meta": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0",
+      "body_keys": [
+        "email",
+        "password"
+      ]
+    },
+    "outcome": {
+      "status_code": 201,
+      "success": true
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1454",
+    "event": "login_attempt",
+    "endpoint": "POST /users/login",
+    "timestamp": "2026-09-21T15:12:52.394Z",
+    "durationMs": 45,
+    "credentials": {
+      "email": "ihor@shop.com",
+      "email_domain": "shop.com"
+    },
+    "security": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0",
+      "password_field_present": true
+    },
+    "attempt": {
+      "success": true,
+      "reason": null,
+      "token_issued": true,
+      "user_id": 4
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1455",
+    "event": "user_registered",
+    "endpoint": "POST /users/register",
+    "timestamp": "2026-09-21T15:12:52.451Z",
+    "durationMs": 53,
+    "account": {
+      "user_id": 5,
+      "email": "sofia@shop.com",
+      "is_owner": false
+    },
+    "registration": {
+      "email_domain": "shop.com",
+      "has_initial_settings": true
+    },
+    "request_meta": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0",
+      "body_keys": [
+        "email",
+        "password"
+      ]
+    },
+    "outcome": {
+      "status_code": 201,
+      "success": true
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1456",
+    "event": "login_attempt",
+    "endpoint": "POST /users/login",
+    "timestamp": "2026-09-21T15:12:52.508Z",
+    "durationMs": 53,
+    "credentials": {
+      "email": "sofia@shop.com",
+      "email_domain": "shop.com"
+    },
+    "security": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0",
+      "password_field_present": true
+    },
+    "attempt": {
+      "success": true,
+      "reason": null,
+      "token_issued": true,
+      "user_id": 5
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1457",
+    "event": "product_create_attempt",
+    "endpoint": "POST /products",
+    "timestamp": "2026-09-21T15:12:52.581Z",
+    "durationMs": 16,
+    "outcome": {
+      "status_code": 201,
+      "success": true
+    },
+    "product": {
+      "product_id": 1,
+      "name": "MacBook Pro 14",
+      "name_length": 14,
+      "price": 95000,
+      "currency": "UAH",
+      "description_length": 30
+    },
+    "owner": {
+      "user_id": 1,
+      "email": "olena@shop.com",
+      "was_already_owner": false
+    },
+    "attributes": {
+      "initial_count": 4,
+      "names": [
+        "color",
+        "ram",
+        "storage",
+        "weight"
+      ]
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1458",
+    "event": "product_create_attempt",
+    "endpoint": "POST /products",
+    "timestamp": "2026-09-21T15:12:52.590Z",
+    "durationMs": 6,
+    "outcome": {
+      "status_code": 201,
+      "success": true
+    },
+    "product": {
+      "product_id": 2,
+      "name": "iPhone 15 Pro",
+      "name_length": 13,
+      "price": 52000,
+      "currency": "UAH",
+      "description_length": 19
+    },
+    "owner": {
+      "user_id": 1,
+      "email": "olena@shop.com",
+      "was_already_owner": true
+    },
+    "attributes": {
+      "initial_count": 2,
+      "names": [
+        "color",
+        "storage"
+      ]
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1459",
+    "event": "product_create_attempt",
+    "endpoint": "POST /products",
+    "timestamp": "2026-09-21T15:12:52.603Z",
+    "durationMs": 10,
+    "outcome": {
+      "status_code": 201,
+      "success": true
+    },
+    "product": {
+      "product_id": 3,
+      "name": "Cotton T-Shirt",
+      "name_length": 14,
+      "price": 750,
+      "currency": "UAH",
+      "description_length": 20
+    },
+    "owner": {
+      "user_id": 2,
+      "email": "taras@shop.com",
+      "was_already_owner": false
+    },
+    "attributes": {
+      "initial_count": 3,
+      "names": [
+        "size",
+        "material",
+        "color"
+      ]
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee145a",
+    "event": "product_create_attempt",
+    "endpoint": "POST /products",
+    "timestamp": "2026-09-21T15:12:52.612Z",
+    "durationMs": 6,
+    "outcome": {
+      "status_code": 201,
+      "success": true
+    },
+    "product": {
+      "product_id": 4,
+      "name": "Leather Jacket",
+      "name_length": 14,
+      "price": 6200,
+      "currency": "UAH",
+      "description_length": 22
+    },
+    "owner": {
+      "user_id": 2,
+      "email": "taras@shop.com",
+      "was_already_owner": true
+    },
+    "attributes": {
+      "initial_count": 2,
+      "names": [
+        "size",
+        "material"
+      ]
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee145b",
+    "event": "product_create_attempt",
+    "endpoint": "POST /products",
+    "timestamp": "2026-09-21T15:12:52.623Z",
+    "durationMs": 8,
+    "outcome": {
+      "status_code": 201,
+      "success": true
+    },
+    "product": {
+      "product_id": 5,
+      "name": "Espresso Machine",
+      "name_length": 16,
+      "price": 15400,
+      "currency": "UAH",
+      "description_length": 29
+    },
+    "owner": {
+      "user_id": 3,
+      "email": "maria@shop.com",
+      "was_already_owner": false
+    },
+    "attributes": {
+      "initial_count": 3,
+      "names": [
+        "power",
+        "weight",
+        "pressure"
+      ]
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee145c",
+    "event": "product_create_attempt",
+    "endpoint": "POST /products",
+    "timestamp": "2026-09-21T15:12:52.629Z",
+    "durationMs": 5,
+    "outcome": {
+      "status_code": 201,
+      "success": true
+    },
+    "product": {
+      "product_id": 6,
+      "name": "Ceramic Mug Set",
+      "name_length": 15,
+      "price": 890,
+      "currency": "UAH",
+      "description_length": 16
+    },
+    "owner": {
+      "user_id": 3,
+      "email": "maria@shop.com",
+      "was_already_owner": true
+    },
+    "attributes": {
+      "initial_count": 2,
+      "names": [
+        "color",
+        "volume"
+      ]
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee145d",
+    "event": "product_create_attempt",
+    "endpoint": "POST /products",
+    "timestamp": "2026-09-21T15:12:52.639Z",
+    "durationMs": 7,
+    "outcome": {
+      "status_code": 201,
+      "success": true
+    },
+    "product": {
+      "product_id": 7,
+      "name": "Road Bike Helmet",
+      "name_length": 16,
+      "price": 2350,
+      "currency": "UAH",
+      "description_length": 26
+    },
+    "owner": {
+      "user_id": 4,
+      "email": "ihor@shop.com",
+      "was_already_owner": false
+    },
+    "attributes": {
+      "initial_count": 3,
+      "names": [
+        "size",
+        "color",
+        "weight"
+      ]
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee145e",
+    "event": "attribute_add_attempt",
+    "endpoint": "POST /products/:id/attributes",
+    "timestamp": "2026-09-21T15:12:52.646Z",
+    "outcome": {
+      "status_code": 201,
+      "success": true
+    },
+    "product_id": 2,
+    "attribute": {
+      "attribute_id": 20,
+      "name": "battery_health",
+      "value": "98%",
+      "value_length": 3
+    },
+    "owner": {
+      "user_id": 1
+    },
+    "collection_state": {
+      "total_after_insert": 3
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee145f",
+    "event": "product_create_attempt",
+    "endpoint": "POST /products",
+    "timestamp": "2026-09-21T15:12:52.653Z",
+    "durationMs": 0,
+    "outcome": {
+      "status_code": 401,
+      "success": false
+    },
+    "product": {
+      "rejected_name": "Hack"
+    },
+    "owner": {
+      "user_id": null,
+      "email": null,
+      "was_already_owner": false
+    },
+    "attributes": {
+      "initial_count": 0,
+      "names": []
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1460",
+    "event": "attribute_add_attempt",
+    "endpoint": "POST /products/:id/attributes",
+    "timestamp": "2026-09-21T15:12:52.658Z",
+    "outcome": {
+      "status_code": 201,
+      "success": true
+    },
+    "product_id": 1,
+    "attribute": {
+      "attribute_id": 21,
+      "name": "warranty",
+      "value": "24 months",
+      "value_length": 9
+    },
+    "owner": {
+      "user_id": 1
+    },
+    "collection_state": {
+      "total_after_insert": 5
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1461",
+    "event": "attribute_add_attempt",
+    "endpoint": "POST /products/:id/attributes",
+    "timestamp": "2026-09-21T15:12:52.664Z",
+    "outcome": {
+      "status_code": 201,
+      "success": true
+    },
+    "product_id": 3,
+    "attribute": {
+      "attribute_id": 22,
+      "name": "fit",
+      "value": "regular",
+      "value_length": 7
+    },
+    "owner": {
+      "user_id": 2
+    },
+    "collection_state": {
+      "total_after_insert": 4
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1462",
+    "event": "attribute_add_attempt",
+    "endpoint": "POST /products/:id/attributes",
+    "timestamp": "2026-09-21T15:12:52.669Z",
+    "outcome": {
+      "status_code": 201,
+      "success": true
+    },
+    "product_id": 5,
+    "attribute": {
+      "attribute_id": 23,
+      "name": "material",
+      "value": "stainless steel",
+      "value_length": 15
+    },
+    "owner": {
+      "user_id": 3
+    },
+    "collection_state": {
+      "total_after_insert": 4
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1463",
+    "event": "attribute_add_attempt",
+    "endpoint": "POST /products/:id/attributes",
+    "timestamp": "2026-09-21T15:12:52.674Z",
+    "outcome": {
+      "status_code": 201,
+      "success": true
+    },
+    "product_id": 6,
+    "attribute": {
+      "attribute_id": 24,
+      "name": "dishwasher_safe",
+      "value": "yes",
+      "value_length": 3
+    },
+    "owner": {
+      "user_id": 3
+    },
+    "collection_state": {
+      "total_after_insert": 3
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1464",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.685Z",
+    "filters": {
+      "owner_id": null,
+      "search": null,
+      "min_price": null,
+      "max_price": null
+    },
+    "pagination": {
+      "limit": 3,
+      "offset": 0
+    },
+    "result": {
+      "count": 3,
+      "total_available": 7,
+      "price_range": {
+        "min": 750,
+        "max": 95000
+      }
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1465",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.688Z",
+    "filters": {
+      "owner_id": 1,
+      "search": null,
+      "min_price": null,
+      "max_price": null
+    },
+    "pagination": {
+      "limit": 20,
+      "offset": 0
+    },
+    "result": {
+      "count": 2,
+      "total_available": 2,
+      "price_range": {
+        "min": 52000,
+        "max": 95000
+      }
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1466",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.692Z",
+    "filters": {
+      "owner_id": null,
+      "search": null,
+      "min_price": 500,
+      "max_price": 60000
+    },
+    "pagination": {
+      "limit": 20,
+      "offset": 0
+    },
+    "result": {
+      "count": 6,
+      "total_available": 6,
+      "price_range": {
+        "min": 750,
+        "max": 52000
+      }
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1467",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.696Z",
+    "filters": {
+      "owner_id": null,
+      "search": "Pro",
+      "min_price": null,
+      "max_price": null
+    },
+    "pagination": {
+      "limit": 20,
+      "offset": 0
+    },
+    "result": {
+      "count": 2,
+      "total_available": 2,
+      "price_range": {
+        "min": 52000,
+        "max": 95000
+      }
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1468",
+    "event": "product_detail_viewed",
+    "endpoint": "GET /products/:id",
+    "timestamp": "2026-09-21T15:12:52.702Z",
+    "product_id": 1,
+    "found": true,
+    "snapshot": {
+      "name": "MacBook Pro 14",
+      "price": 95000,
+      "owner_id": 1,
+      "created_at": "2026-09-21T15:12:52.000Z"
+    },
+    "attributes": {
+      "count": 5,
+      "names": [
+        "color",
+        "ram",
+        "storage",
+        "weight",
+        "warranty"
+      ]
+    },
+    "viewer": {
+      "authenticated": false,
+      "viewer_id": null
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1469",
+    "event": "attributes_listed",
+    "endpoint": "GET /products/:id/attributes",
+    "timestamp": "2026-09-21T15:12:52.705Z",
+    "product_id": 1,
+    "found_product": true,
+    "result": {
+      "count": 5,
+      "names": [
+        "color",
+        "ram",
+        "storage",
+        "weight",
+        "warranty"
+      ]
+    },
+    "grouped_by_name": {
+      "color": [
+        "space black"
+      ],
+      "ram": [
+        "18GB"
+      ],
+      "storage": [
+        "512GB SSD"
+      ],
+      "weight": [
+        "1.6kg"
+      ],
+      "warranty": [
+        "24 months"
+      ]
+    },
+    "viewer": {
+      "authenticated": false
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee146a",
+    "event": "user_profile_viewed",
+    "endpoint": "GET /users/:id",
+    "timestamp": "2026-09-21T15:12:52.709Z",
+    "viewer": {
+      "authenticated": false,
+      "viewer_id": null
+    },
+    "target": {
+      "requested_id": 1,
+      "found": true,
+      "is_owner": true
+    },
+    "profile": {
+      "email": "olena@shop.com",
+      "email_domain": "shop.com",
+      "products_count": 2,
+      "member_since_days": 0
+    },
+    "outcome": {
+      "status_code": 200
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee146b",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.739Z",
+    "filters": {
+      "owner_id": null,
+      "search": null,
+      "min_price": null,
+      "max_price": null
+    },
+    "pagination": {
+      "limit": 3,
+      "offset": 3
+    },
+    "result": {
+      "count": 3,
+      "total_available": 7,
+      "price_range": {
+        "min": 890,
+        "max": 15400
+      }
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee146c",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.742Z",
+    "filters": {
+      "owner_id": 2,
+      "search": null,
+      "min_price": null,
+      "max_price": null
+    },
+    "pagination": {
+      "limit": 20,
+      "offset": 0
+    },
+    "result": {
+      "count": 2,
+      "total_available": 2,
+      "price_range": {
+        "min": 750,
+        "max": 6200
+      }
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee146d",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.745Z",
+    "filters": {
+      "owner_id": null,
+      "search": null,
+      "min_price": 500,
+      "max_price": 60000
+    },
+    "pagination": {
+      "limit": 20,
+      "offset": 0
+    },
+    "result": {
+      "count": 6,
+      "total_available": 6,
+      "price_range": {
+        "min": 750,
+        "max": 52000
+      }
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee146e",
+    "event": "product_detail_viewed",
+    "endpoint": "GET /products/:id",
+    "timestamp": "2026-09-21T15:12:52.749Z",
+    "product_id": 2,
+    "found": true,
+    "snapshot": {
+      "name": "iPhone 15 Pro",
+      "price": 52000,
+      "owner_id": 1,
+      "created_at": "2026-09-21T15:12:52.000Z"
+    },
+    "attributes": {
+      "count": 3,
+      "names": [
+        "color",
+        "storage",
+        "battery_health"
+      ]
+    },
+    "viewer": {
+      "authenticated": false,
+      "viewer_id": null
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee146f",
+    "event": "attributes_listed",
+    "endpoint": "GET /products/:id/attributes",
+    "timestamp": "2026-09-21T15:12:52.751Z",
+    "product_id": 2,
+    "found_product": true,
+    "result": {
+      "count": 3,
+      "names": [
+        "color",
+        "storage",
+        "battery_health"
+      ]
+    },
+    "grouped_by_name": {
+      "color": [
+        "natural titanium"
+      ],
+      "storage": [
+        "256GB"
+      ],
+      "battery_health": [
+        "98%"
+      ]
+    },
+    "viewer": {
+      "authenticated": false
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1470",
+    "event": "user_profile_viewed",
+    "endpoint": "GET /users/:id",
+    "timestamp": "2026-09-21T15:12:52.753Z",
+    "viewer": {
+      "authenticated": false,
+      "viewer_id": null
+    },
+    "target": {
+      "requested_id": 2,
+      "found": true,
+      "is_owner": true
+    },
+    "profile": {
+      "email": "taras@shop.com",
+      "email_domain": "shop.com",
+      "products_count": 2,
+      "member_since_days": 0
+    },
+    "outcome": {
+      "status_code": 200
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1471",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.782Z",
+    "filters": {
+      "owner_id": null,
+      "search": null,
+      "min_price": null,
+      "max_price": null
+    },
+    "pagination": {
+      "limit": 3,
+      "offset": 6
+    },
+    "result": {
+      "count": 1,
+      "total_available": 7,
+      "price_range": {
+        "min": 2350,
+        "max": 2350
+      }
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1472",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.786Z",
+    "filters": {
+      "owner_id": 3,
+      "search": null,
+      "min_price": null,
+      "max_price": null
+    },
+    "pagination": {
+      "limit": 20,
+      "offset": 0
+    },
+    "result": {
+      "count": 2,
+      "total_available": 2,
+      "price_range": {
+        "min": 890,
+        "max": 15400
+      }
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1473",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.790Z",
+    "filters": {
+      "owner_id": null,
+      "search": null,
+      "min_price": 500,
+      "max_price": 60000
+    },
+    "pagination": {
+      "limit": 20,
+      "offset": 0
+    },
+    "result": {
+      "count": 6,
+      "total_available": 6,
+      "price_range": {
+        "min": 750,
+        "max": 52000
+      }
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1474",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.793Z",
+    "filters": {
+      "owner_id": null,
+      "search": "Pro",
+      "min_price": null,
+      "max_price": null
+    },
+    "pagination": {
+      "limit": 20,
+      "offset": 0
+    },
+    "result": {
+      "count": 2,
+      "total_available": 2,
+      "price_range": {
+        "min": 52000,
+        "max": 95000
+      }
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1475",
+    "event": "product_detail_viewed",
+    "endpoint": "GET /products/:id",
+    "timestamp": "2026-09-21T15:12:52.797Z",
+    "product_id": 3,
+    "found": true,
+    "snapshot": {
+      "name": "Cotton T-Shirt",
+      "price": 750,
+      "owner_id": 2,
+      "created_at": "2026-09-21T15:12:52.000Z"
+    },
+    "attributes": {
+      "count": 4,
+      "names": [
+        "size",
+        "material",
+        "color",
+        "fit"
+      ]
+    },
+    "viewer": {
+      "authenticated": false,
+      "viewer_id": null
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1476",
+    "event": "attributes_listed",
+    "endpoint": "GET /products/:id/attributes",
+    "timestamp": "2026-09-21T15:12:52.800Z",
+    "product_id": 3,
+    "found_product": true,
+    "result": {
+      "count": 4,
+      "names": [
+        "size",
+        "material",
+        "color",
+        "fit"
+      ]
+    },
+    "grouped_by_name": {
+      "size": [
+        "L"
+      ],
+      "material": [
+        "100% cotton"
+      ],
+      "color": [
+        "white"
+      ],
+      "fit": [
+        "regular"
+      ]
+    },
+    "viewer": {
+      "authenticated": false
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1477",
+    "event": "user_profile_viewed",
+    "endpoint": "GET /users/:id",
+    "timestamp": "2026-09-21T15:12:52.803Z",
+    "viewer": {
+      "authenticated": false,
+      "viewer_id": null
+    },
+    "target": {
+      "requested_id": 3,
+      "found": true,
+      "is_owner": true
+    },
+    "profile": {
+      "email": "maria@shop.com",
+      "email_domain": "shop.com",
+      "products_count": 2,
+      "member_since_days": 0
+    },
+    "outcome": {
+      "status_code": 200
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1478",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.833Z",
+    "filters": {
+      "owner_id": null,
+      "search": null,
+      "min_price": null,
+      "max_price": null
+    },
+    "pagination": {
+      "limit": 3,
+      "offset": 9
+    },
+    "result": {
+      "count": 0,
+      "total_available": 7,
+      "price_range": null
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1479",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.836Z",
+    "filters": {
+      "owner_id": 4,
+      "search": null,
+      "min_price": null,
+      "max_price": null
+    },
+    "pagination": {
+      "limit": 20,
+      "offset": 0
+    },
+    "result": {
+      "count": 1,
+      "total_available": 1,
+      "price_range": {
+        "min": 2350,
+        "max": 2350
+      }
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee147a",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.840Z",
+    "filters": {
+      "owner_id": null,
+      "search": null,
+      "min_price": 500,
+      "max_price": 60000
+    },
+    "pagination": {
+      "limit": 20,
+      "offset": 0
+    },
+    "result": {
+      "count": 6,
+      "total_available": 6,
+      "price_range": {
+        "min": 750,
+        "max": 52000
+      }
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee147b",
+    "event": "product_detail_viewed",
+    "endpoint": "GET /products/:id",
+    "timestamp": "2026-09-21T15:12:52.843Z",
+    "product_id": 4,
+    "found": true,
+    "snapshot": {
+      "name": "Leather Jacket",
+      "price": 6200,
+      "owner_id": 2,
+      "created_at": "2026-09-21T15:12:52.000Z"
+    },
+    "attributes": {
+      "count": 2,
+      "names": [
+        "size",
+        "material"
+      ]
+    },
+    "viewer": {
+      "authenticated": false,
+      "viewer_id": null
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee147c",
+    "event": "attributes_listed",
+    "endpoint": "GET /products/:id/attributes",
+    "timestamp": "2026-09-21T15:12:52.847Z",
+    "product_id": 4,
+    "found_product": true,
+    "result": {
+      "count": 2,
+      "names": [
+        "size",
+        "material"
+      ]
+    },
+    "grouped_by_name": {
+      "size": [
+        "M"
+      ],
+      "material": [
+        "leather"
+      ]
+    },
+    "viewer": {
+      "authenticated": false
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee147d",
+    "event": "user_profile_viewed",
+    "endpoint": "GET /users/:id",
+    "timestamp": "2026-09-21T15:12:52.850Z",
+    "viewer": {
+      "authenticated": false,
+      "viewer_id": null
+    },
+    "target": {
+      "requested_id": 4,
+      "found": true,
+      "is_owner": true
+    },
+    "profile": {
+      "email": "ihor@shop.com",
+      "email_domain": "shop.com",
+      "products_count": 1,
+      "member_since_days": 0
+    },
+    "outcome": {
+      "status_code": 200
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee147e",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.880Z",
+    "filters": {
+      "owner_id": null,
+      "search": null,
+      "min_price": null,
+      "max_price": null
+    },
+    "pagination": {
+      "limit": 3,
+      "offset": 12
+    },
+    "result": {
+      "count": 0,
+      "total_available": 7,
+      "price_range": null
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee147f",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.884Z",
+    "filters": {
+      "owner_id": 5,
+      "search": null,
+      "min_price": null,
+      "max_price": null
+    },
+    "pagination": {
+      "limit": 20,
+      "offset": 0
+    },
+    "result": {
+      "count": 0,
+      "total_available": 0,
+      "price_range": null
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1480",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.888Z",
+    "filters": {
+      "owner_id": null,
+      "search": null,
+      "min_price": 500,
+      "max_price": 60000
+    },
+    "pagination": {
+      "limit": 20,
+      "offset": 0
+    },
+    "result": {
+      "count": 6,
+      "total_available": 6,
+      "price_range": {
+        "min": 750,
+        "max": 52000
+      }
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1481",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.892Z",
+    "filters": {
+      "owner_id": null,
+      "search": "Pro",
+      "min_price": null,
+      "max_price": null
+    },
+    "pagination": {
+      "limit": 20,
+      "offset": 0
+    },
+    "result": {
+      "count": 2,
+      "total_available": 2,
+      "price_range": {
+        "min": 52000,
+        "max": 95000
+      }
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1482",
+    "event": "product_detail_viewed",
+    "endpoint": "GET /products/:id",
+    "timestamp": "2026-09-21T15:12:52.895Z",
+    "product_id": 5,
+    "found": true,
+    "snapshot": {
+      "name": "Espresso Machine",
+      "price": 15400,
+      "owner_id": 3,
+      "created_at": "2026-09-21T15:12:52.000Z"
+    },
+    "attributes": {
+      "count": 4,
+      "names": [
+        "power",
+        "weight",
+        "pressure",
+        "material"
+      ]
+    },
+    "viewer": {
+      "authenticated": false,
+      "viewer_id": null
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1483",
+    "event": "attributes_listed",
+    "endpoint": "GET /products/:id/attributes",
+    "timestamp": "2026-09-21T15:12:52.899Z",
+    "product_id": 5,
+    "found_product": true,
+    "result": {
+      "count": 4,
+      "names": [
+        "power",
+        "weight",
+        "pressure",
+        "material"
+      ]
+    },
+    "grouped_by_name": {
+      "power": [
+        "1350W"
+      ],
+      "weight": [
+        "4.4kg"
+      ],
+      "pressure": [
+        "15 bar"
+      ],
+      "material": [
+        "stainless steel"
+      ]
+    },
+    "viewer": {
+      "authenticated": false
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1484",
+    "event": "user_profile_viewed",
+    "endpoint": "GET /users/:id",
+    "timestamp": "2026-09-21T15:12:52.903Z",
+    "viewer": {
+      "authenticated": false,
+      "viewer_id": null
+    },
+    "target": {
+      "requested_id": 5,
+      "found": true,
+      "is_owner": false
+    },
+    "profile": {
+      "email": "sofia@shop.com",
+      "email_domain": "shop.com",
+      "products_count": 0,
+      "member_since_days": 0
+    },
+    "outcome": {
+      "status_code": 200
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1485",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.933Z",
+    "filters": {
+      "owner_id": null,
+      "search": null,
+      "min_price": null,
+      "max_price": null
+    },
+    "pagination": {
+      "limit": 3,
+      "offset": 15
+    },
+    "result": {
+      "count": 0,
+      "total_available": 7,
+      "price_range": null
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1486",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.935Z",
+    "filters": {
+      "owner_id": 1,
+      "search": null,
+      "min_price": null,
+      "max_price": null
+    },
+    "pagination": {
+      "limit": 20,
+      "offset": 0
+    },
+    "result": {
+      "count": 2,
+      "total_available": 2,
+      "price_range": {
+        "min": 52000,
+        "max": 95000
+      }
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1487",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.939Z",
+    "filters": {
+      "owner_id": null,
+      "search": null,
+      "min_price": 500,
+      "max_price": 60000
+    },
+    "pagination": {
+      "limit": 20,
+      "offset": 0
+    },
+    "result": {
+      "count": 6,
+      "total_available": 6,
+      "price_range": {
+        "min": 750,
+        "max": 52000
+      }
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1488",
+    "event": "product_detail_viewed",
+    "endpoint": "GET /products/:id",
+    "timestamp": "2026-09-21T15:12:52.942Z",
+    "product_id": 6,
+    "found": true,
+    "snapshot": {
+      "name": "Ceramic Mug Set",
+      "price": 890,
+      "owner_id": 3,
+      "created_at": "2026-09-21T15:12:52.000Z"
+    },
+    "attributes": {
+      "count": 3,
+      "names": [
+        "color",
+        "volume",
+        "dishwasher_safe"
+      ]
+    },
+    "viewer": {
+      "authenticated": false,
+      "viewer_id": null
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1489",
+    "event": "attributes_listed",
+    "endpoint": "GET /products/:id/attributes",
+    "timestamp": "2026-09-21T15:12:52.945Z",
+    "product_id": 6,
+    "found_product": true,
+    "result": {
+      "count": 3,
+      "names": [
+        "color",
+        "volume",
+        "dishwasher_safe"
+      ]
+    },
+    "grouped_by_name": {
+      "color": [
+        "grey"
+      ],
+      "volume": [
+        "350ml"
+      ],
+      "dishwasher_safe": [
+        "yes"
+      ]
+    },
+    "viewer": {
+      "authenticated": false
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee148a",
+    "event": "user_profile_viewed",
+    "endpoint": "GET /users/:id",
+    "timestamp": "2026-09-21T15:12:52.949Z",
+    "viewer": {
+      "authenticated": false,
+      "viewer_id": null
+    },
+    "target": {
+      "requested_id": 1,
+      "found": true,
+      "is_owner": true
+    },
+    "profile": {
+      "email": "olena@shop.com",
+      "email_domain": "shop.com",
+      "products_count": 2,
+      "member_since_days": 0
+    },
+    "outcome": {
+      "status_code": 200
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee148b",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.978Z",
+    "filters": {
+      "owner_id": null,
+      "search": null,
+      "min_price": null,
+      "max_price": null
+    },
+    "pagination": {
+      "limit": 3,
+      "offset": 18
+    },
+    "result": {
+      "count": 0,
+      "total_available": 7,
+      "price_range": null
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee148c",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.982Z",
+    "filters": {
+      "owner_id": 2,
+      "search": null,
+      "min_price": null,
+      "max_price": null
+    },
+    "pagination": {
+      "limit": 20,
+      "offset": 0
+    },
+    "result": {
+      "count": 2,
+      "total_available": 2,
+      "price_range": {
+        "min": 750,
+        "max": 6200
+      }
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee148d",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.986Z",
+    "filters": {
+      "owner_id": null,
+      "search": null,
+      "min_price": 500,
+      "max_price": 60000
+    },
+    "pagination": {
+      "limit": 20,
+      "offset": 0
+    },
+    "result": {
+      "count": 6,
+      "total_available": 6,
+      "price_range": {
+        "min": 750,
+        "max": 52000
+      }
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee148e",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.990Z",
+    "filters": {
+      "owner_id": null,
+      "search": "Pro",
+      "min_price": null,
+      "max_price": null
+    },
+    "pagination": {
+      "limit": 20,
+      "offset": 0
+    },
+    "result": {
+      "count": 2,
+      "total_available": 2,
+      "price_range": {
+        "min": 52000,
+        "max": 95000
+      }
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee148f",
+    "event": "product_detail_viewed",
+    "endpoint": "GET /products/:id",
+    "timestamp": "2026-09-21T15:12:52.993Z",
+    "product_id": 7,
+    "found": true,
+    "snapshot": {
+      "name": "Road Bike Helmet",
+      "price": 2350,
+      "owner_id": 4,
+      "created_at": "2026-09-21T15:12:52.000Z"
+    },
+    "attributes": {
+      "count": 3,
+      "names": [
+        "size",
+        "color",
+        "weight"
+      ]
+    },
+    "viewer": {
+      "authenticated": false,
+      "viewer_id": null
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1490",
+    "event": "attributes_listed",
+    "endpoint": "GET /products/:id/attributes",
+    "timestamp": "2026-09-21T15:12:52.996Z",
+    "product_id": 7,
+    "found_product": true,
+    "result": {
+      "count": 3,
+      "names": [
+        "size",
+        "color",
+        "weight"
+      ]
+    },
+    "grouped_by_name": {
+      "size": [
+        "55-58cm"
+      ],
+      "color": [
+        "red"
+      ],
+      "weight": [
+        "260g"
+      ]
+    },
+    "viewer": {
+      "authenticated": false
+    }
+  },
+  {
+    "_id": "6ab14975d529d09415ee1491",
+    "event": "user_profile_viewed",
+    "endpoint": "GET /users/:id",
+    "timestamp": "2026-09-21T15:12:53.000Z",
+    "viewer": {
+      "authenticated": false,
+      "viewer_id": null
+    },
+    "target": {
+      "requested_id": 2,
+      "found": true,
+      "is_owner": true
+    },
+    "profile": {
+      "email": "taras@shop.com",
+      "email_domain": "shop.com",
+      "products_count": 2,
+      "member_since_days": 0
+    },
+    "outcome": {
+      "status_code": 200
+    }
+  },
+  {
+    "_id": "6ab14975d529d09415ee1492",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:53.029Z",
+    "filters": {
+      "owner_id": null,
+      "search": null,
+      "min_price": null,
+      "max_price": null
+    },
+    "pagination": {
+      "limit": 3,
+      "offset": 21
+    },
+    "result": {
+      "count": 0,
+      "total_available": 7,
+      "price_range": null
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14975d529d09415ee1493",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:53.034Z",
+    "filters": {
+      "owner_id": 3,
+      "search": null,
+      "min_price": null,
+      "max_price": null
+    },
+    "pagination": {
+      "limit": 20,
+      "offset": 0
+    },
+    "result": {
+      "count": 2,
+      "total_available": 2,
+      "price_range": {
+        "min": 890,
+        "max": 15400
+      }
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14975d529d09415ee1494",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:53.038Z",
+    "filters": {
+      "owner_id": null,
+      "search": null,
+      "min_price": 500,
+      "max_price": 60000
+    },
+    "pagination": {
+      "limit": 20,
+      "offset": 0
+    },
+    "result": {
+      "count": 6,
+      "total_available": 6,
+      "price_range": {
+        "min": 750,
+        "max": 52000
+      }
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14975d529d09415ee1495",
+    "event": "product_detail_viewed",
+    "endpoint": "GET /products/:id",
+    "timestamp": "2026-09-21T15:12:53.042Z",
+    "product_id": 1,
+    "found": true,
+    "snapshot": {
+      "name": "MacBook Pro 14",
+      "price": 95000,
+      "owner_id": 1,
+      "created_at": "2026-09-21T15:12:52.000Z"
+    },
+    "attributes": {
+      "count": 5,
+      "names": [
+        "color",
+        "ram",
+        "storage",
+        "weight",
+        "warranty"
+      ]
+    },
+    "viewer": {
+      "authenticated": false,
+      "viewer_id": null
+    }
+  },
+  {
+    "_id": "6ab14975d529d09415ee1496",
+    "event": "attributes_listed",
+    "endpoint": "GET /products/:id/attributes",
+    "timestamp": "2026-09-21T15:12:53.045Z",
+    "product_id": 1,
+    "found_product": true,
+    "result": {
+      "count": 5,
+      "names": [
+        "color",
+        "ram",
+        "storage",
+        "weight",
+        "warranty"
+      ]
+    },
+    "grouped_by_name": {
+      "color": [
+        "space black"
+      ],
+      "ram": [
+        "18GB"
+      ],
+      "storage": [
+        "512GB SSD"
+      ],
+      "weight": [
+        "1.6kg"
+      ],
+      "warranty": [
+        "24 months"
+      ]
+    },
+    "viewer": {
+      "authenticated": false
+    }
+  },
+  {
+    "_id": "6ab14975d529d09415ee1497",
+    "event": "user_profile_viewed",
+    "endpoint": "GET /users/:id",
+    "timestamp": "2026-09-21T15:12:53.049Z",
+    "viewer": {
+      "authenticated": false,
+      "viewer_id": null
+    },
+    "target": {
+      "requested_id": 3,
+      "found": true,
+      "is_owner": true
+    },
+    "profile": {
+      "email": "maria@shop.com",
+      "email_domain": "shop.com",
+      "products_count": 2,
+      "member_since_days": 0
+    },
+    "outcome": {
+      "status_code": 200
+    }
+  },
+  {
+    "_id": "6ab14975d529d09415ee1498",
+    "event": "product_updated",
+    "endpoint": "PUT /products/:id",
+    "timestamp": "2026-09-21T15:12:53.079Z",
+    "product_id": 3,
+    "authorization": {
+      "is_owner": true,
+      "status_code": 200
+    },
+    "changes": {
+      "fields": [
+        "price"
+      ],
+      "before": {
+        "name": "Cotton T-Shirt",
+        "description": "Basic unisex t-shirt",
+        "price": 750
+      },
+      "after": {
+        "name": "Cotton T-Shirt",
+        "description": "Basic unisex t-shirt",
+        "price": 690
+      }
+    },
+    "owner": {
+      "user_id": 2
+    }
+  },
+  {
+    "_id": "6ab14975d529d09415ee1499",
+    "event": "product_updated",
+    "endpoint": "PUT /products/:id",
+    "timestamp": "2026-09-21T15:12:53.085Z",
+    "product_id": 3,
+    "authorization": {
+      "is_owner": true,
+      "status_code": 200
+    },
+    "changes": {
+      "fields": [
+        "description"
+      ],
+      "before": {
+        "name": "Cotton T-Shirt",
+        "description": "Basic unisex t-shirt",
+        "price": 690
+      },
+      "after": {
+        "name": "Cotton T-Shirt",
+        "description": "Basic unisex t-shirt, updated price",
+        "price": 690
+      }
+    },
+    "owner": {
+      "user_id": 2
+    }
+  },
+  {
+    "_id": "6ab14975d529d09415ee149a",
+    "event": "product_updated",
+    "endpoint": "PUT /products/:id",
+    "timestamp": "2026-09-21T15:12:53.091Z",
+    "product_id": 1,
+    "authorization": {
+      "is_owner": true,
+      "status_code": 200
+    },
+    "changes": {
+      "fields": [
+        "description",
+        "price"
+      ],
+      "before": {
+        "name": "MacBook Pro 14",
+        "description": "Apple laptop, M3 Pro, 18GB RAM",
+        "price": 95000
+      },
+      "after": {
+        "name": "MacBook Pro 14",
+        "description": "Apple laptop, M3 Pro, price drop",
+        "price": 92500
+      }
+    },
+    "owner": {
+      "user_id": 1
+    }
+  },
+  {
+    "_id": "6ab14975d529d09415ee149b",
+    "event": "product_updated",
+    "endpoint": "PUT /products/:id",
+    "timestamp": "2026-09-21T15:12:53.095Z",
+    "product_id": 5,
+    "authorization": {
+      "is_owner": true,
+      "status_code": 200
+    },
+    "changes": {
+      "fields": [
+        "price"
+      ],
+      "before": {
+        "name": "Espresso Machine",
+        "description": "Semi-automatic coffee machine",
+        "price": 15400
+      },
+      "after": {
+        "name": "Espresso Machine",
+        "description": "Semi-automatic coffee machine",
+        "price": 14900
+      }
+    },
+    "owner": {
+      "user_id": 3
+    }
+  },
+  {
+    "_id": "6ab14975d529d09415ee149c",
+    "event": "product_updated",
+    "endpoint": "PUT /products/:id",
+    "timestamp": "2026-09-21T15:12:53.100Z",
+    "product_id": 4,
+    "authorization": {
+      "is_owner": true,
+      "status_code": 200
+    },
+    "changes": {
+      "fields": [
+        "description"
+      ],
+      "before": {
+        "name": "Leather Jacket",
+        "description": "Genuine leather jacket",
+        "price": 6200
+      },
+      "after": {
+        "name": "Leather Jacket",
+        "description": "Genuine leather jacket, size M",
+        "price": 6200
+      }
+    },
+    "owner": {
+      "user_id": 2
+    }
+  },
+  {
+    "_id": "6ab14975d529d09415ee149d",
+    "event": "product_deleted",
+    "endpoint": "DELETE /products/:id",
+    "timestamp": "2026-09-21T15:12:53.107Z",
+    "product_id": 7,
+    "authorization": {
+      "is_owner": true,
+      "status_code": 200
+    },
+    "removed": {
+      "name": "Road Bike Helmet",
+      "price": 2350,
+      "lifetime_hours": 0
+    },
+    "cascade": {
+      "attributes_removed": 3
+    }
+  },
+  {
+    "_id": "6ab14975d529d09415ee149e",
+    "event": "settings_updated",
+    "endpoint": "PUT /users/:id/settings",
+    "timestamp": "2026-09-21T15:12:53.112Z",
+    "target_user_id": 1,
+    "requester": {
+      "user_id": 1,
+      "is_same_user": true
+    },
+    "patch": {
+      "keys": [
+        "language",
+        "theme",
+        "currency",
+        "notifications"
+      ]
+    },
+    "merged": {
+      "keys": [
+        "language",
+        "theme",
+        "currency",
+        "notifications"
+      ],
+      "key_count": 4
+    }
+  },
+  {
+    "_id": "6ab14975d529d09415ee149f",
+    "event": "settings_updated",
+    "endpoint": "PUT /users/:id/settings",
+    "timestamp": "2026-09-21T15:12:53.118Z",
+    "target_user_id": 1,
+    "requester": {
+      "user_id": 1,
+      "is_same_user": true
+    },
+    "patch": {
+      "keys": [
+        "theme",
+        "timezone",
+        "notifications"
+      ]
+    },
+    "merged": {
+      "keys": [
+        "language",
+        "theme",
+        "currency",
+        "notifications",
+        "timezone"
+      ],
+      "key_count": 5
+    }
+  },
+  {
+    "_id": "6ab14975d529d09415ee14a0",
+    "event": "settings_read",
+    "endpoint": "GET /users/:id/settings",
+    "timestamp": "2026-09-21T15:12:53.121Z",
+    "target_user_id": 1,
+    "requester": {
+      "user_id": 1,
+      "is_same_user": true
+    },
+    "settings_shape": {
+      "keys": [
+        "language",
+        "theme",
+        "currency",
+        "notifications",
+        "timezone"
+      ],
+      "key_count": 5
+    }
+  },
+  {
+    "_id": "6ab14975d529d09415ee14a1",
+    "event": "settings_updated",
+    "endpoint": "PUT /users/:id/settings",
+    "timestamp": "2026-09-21T15:12:53.126Z",
+    "target_user_id": 2,
+    "requester": {
+      "user_id": 2,
+      "is_same_user": true
+    },
+    "patch": {
+      "keys": [
+        "language",
+        "currency",
+        "density"
+      ]
+    },
+    "merged": {
+      "keys": [
+        "language",
+        "currency",
+        "density"
+      ],
+      "key_count": 3
+    }
+  },
+  {
+    "_id": "6ab14975d529d09415ee14a2",
+    "event": "settings_read",
+    "endpoint": "GET /users/:id/settings",
+    "timestamp": "2026-09-21T15:12:53.129Z",
+    "target_user_id": 2,
+    "requester": {
+      "user_id": 2,
+      "is_same_user": true
+    },
+    "settings_shape": {
+      "keys": [
+        "language",
+        "currency",
+        "density"
+      ],
+      "key_count": 3
+    }
+  },
+  {
+    "_id": "6ab14975d529d09415ee14a3",
+    "event": "login_attempt",
+    "endpoint": "POST /users/login",
+    "timestamp": "2026-09-21T15:12:53.687Z",
+    "durationMs": 44,
+    "credentials": {
+      "email": "olena@shop.com",
+      "email_domain": "shop.com"
+    },
+    "security": {
+      "ip": "::1",
+      "user_agent": "curl/8.22.0",
+      "password_field_present": true
+    },
+    "attempt": {
+      "success": true,
+      "reason": null,
+      "token_issued": true,
+      "user_id": 1
+    }
+  },
+  {
+    "_id": "6ab14975d529d09415ee14a4",
+    "event": "product_create_attempt",
+    "endpoint": "POST /products",
+    "timestamp": "2026-09-21T15:12:53.699Z",
+    "durationMs": 0,
+    "outcome": {
+      "status_code": 401,
+      "success": false
+    },
+    "product": {
+      "rejected_name": "x"
+    },
+    "owner": {
+      "user_id": null,
+      "email": null,
+      "was_already_owner": false
+    },
+    "attributes": {
+      "initial_count": 0,
+      "names": []
+    }
+  },
+  {
+    "_id": "6ab14975d529d09415ee14a5",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:53.707Z",
+    "filters": {
+      "owner_id": null,
+      "search": null,
+      "min_price": null,
+      "max_price": null
+    },
+    "pagination": {
+      "limit": 2,
+      "offset": 0
+    },
+    "result": {
+      "count": 2,
+      "total_available": 6,
+      "price_range": {
+        "min": 52000,
+        "max": 92500
+      }
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "curl/8.22.0"
+    }
+  },
+  {
+    "_id": "6ab14975d529d09415ee14a6",
+    "event": "attributes_listed",
+    "endpoint": "GET /products/:id/attributes",
+    "timestamp": "2026-09-21T15:12:53.732Z",
+    "product_id": 1,
+    "found_product": true,
+    "result": {
+      "count": 5,
+      "names": [
+        "color",
+        "ram",
+        "storage",
+        "weight",
+        "warranty"
+      ]
+    },
+    "grouped_by_name": {
+      "color": [
+        "space black"
+      ],
+      "ram": [
+        "18GB"
+      ],
+      "storage": [
+        "512GB SSD"
+      ],
+      "weight": [
+        "1.6kg"
+      ],
+      "warranty": [
+        "24 months"
+      ]
+    },
+    "viewer": {
+      "authenticated": false
+    }
+  },
+  {
+    "_id": "6ab14975d529d09415ee14a7",
+    "event": "user_profile_viewed",
+    "endpoint": "GET /users/:id",
+    "timestamp": "2026-09-21T15:12:53.756Z",
+    "viewer": {
+      "authenticated": false,
+      "viewer_id": null
+    },
+    "target": {
+      "requested_id": 1,
+      "found": true,
+      "is_owner": true
+    },
+    "profile": {
+      "email": "olena@shop.com",
+      "email_domain": "shop.com",
+      "products_count": 2,
+      "member_since_days": 0
+    },
+    "outcome": {
+      "status_code": 200
+    }
+  }
+]

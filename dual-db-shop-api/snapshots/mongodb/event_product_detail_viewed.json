@@ -1,0 +1,215 @@
+[
+  {
+    "_id": "6ab14974d529d09415ee1468",
+    "event": "product_detail_viewed",
+    "endpoint": "GET /products/:id",
+    "timestamp": "2026-09-21T15:12:52.702Z",
+    "product_id": 1,
+    "found": true,
+    "snapshot": {
+      "name": "MacBook Pro 14",
+      "price": 95000,
+      "owner_id": 1,
+      "created_at": "2026-09-21T15:12:52.000Z"
+    },
+    "attributes": {
+      "count": 5,
+      "names": [
+        "color",
+        "ram",
+        "storage",
+        "weight",
+        "warranty"
+      ]
+    },
+    "viewer": {
+      "authenticated": false,
+      "viewer_id": null
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee146e",
+    "event": "product_detail_viewed",
+    "endpoint": "GET /products/:id",
+    "timestamp": "2026-09-21T15:12:52.749Z",
+    "product_id": 2,
+    "found": true,
+    "snapshot": {
+      "name": "iPhone 15 Pro",
+      "price": 52000,
+      "owner_id": 1,
+      "created_at": "2026-09-21T15:12:52.000Z"
+    },
+    "attributes": {
+      "count": 3,
+      "names": [
+        "color",
+        "storage",
+        "battery_health"
+      ]
+    },
+    "viewer": {
+      "authenticated": false,
+      "viewer_id": null
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1475",
+    "event": "product_detail_viewed",
+    "endpoint": "GET /products/:id",
+    "timestamp": "2026-09-21T15:12:52.797Z",
+    "product_id": 3,
+    "found": true,
+    "snapshot": {
+      "name": "Cotton T-Shirt",
+      "price": 750,
+      "owner_id": 2,
+      "created_at": "2026-09-21T15:12:52.000Z"
+    },
+    "attributes": {
+      "count": 4,
+      "names": [
+        "size",
+        "material",
+        "color",
+        "fit"
+      ]
+    },
+    "viewer": {
+      "authenticated": false,
+      "viewer_id": null
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee147b",
+    "event": "product_detail_viewed",
+    "endpoint": "GET /products/:id",
+    "timestamp": "2026-09-21T15:12:52.843Z",
+    "product_id": 4,
+    "found": true,
+    "snapshot": {
+      "name": "Leather Jacket",
+      "price": 6200,
+      "owner_id": 2,
+      "created_at": "2026-09-21T15:12:52.000Z"
+    },
+    "attributes": {
+      "count": 2,
+      "names": [
+        "size",
+        "material"
+      ]
+    },
+    "viewer": {
+      "authenticated": false,
+      "viewer_id": null
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1482",
+    "event": "product_detail_viewed",
+    "endpoint": "GET /products/:id",
+    "timestamp": "2026-09-21T15:12:52.895Z",
+    "product_id": 5,
+    "found": true,
+    "snapshot": {
+      "name": "Espresso Machine",
+      "price": 15400,
+      "owner_id": 3,
+      "created_at": "2026-09-21T15:12:52.000Z"
+    },
+    "attributes": {
+      "count": 4,
+      "names": [
+        "power",
+        "weight",
+        "pressure",
+        "material"
+      ]
+    },
+    "viewer": {
+      "authenticated": false,
+      "viewer_id": null
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1488",
+    "event": "product_detail_viewed",
+    "endpoint": "GET /products/:id",
+    "timestamp": "2026-09-21T15:12:52.942Z",
+    "product_id": 6,
+    "found": true,
+    "snapshot": {
+      "name": "Ceramic Mug Set",
+      "price": 890,
+      "owner_id": 3,
+      "created_at": "2026-09-21T15:12:52.000Z"
+    },
+    "attributes": {
+      "count": 3,
+      "names": [
+        "color",
+        "volume",
+        "dishwasher_safe"
+      ]
+    },
+    "viewer": {
+      "authenticated": false,
+      "viewer_id": null
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee148f",
+    "event": "product_detail_viewed",
+    "endpoint": "GET /products/:id",
+    "timestamp": "2026-09-21T15:12:52.993Z",
+    "product_id": 7,
+    "found": true,
+    "snapshot": {
+      "name": "Road Bike Helmet",
+      "price": 2350,
+      "owner_id": 4,
+      "created_at": "2026-09-21T15:12:52.000Z"
+    },
+    "attributes": {
+      "count": 3,
+      "names": [
+        "size",
+        "color",
+        "weight"
+      ]
+    },
+    "viewer": {
+      "authenticated": false,
+      "viewer_id": null
+    }
+  },
+  {
+    "_id": "6ab14975d529d09415ee1495",
+    "event": "product_detail_viewed",
+    "endpoint": "GET /products/:id",
+    "timestamp": "2026-09-21T15:12:53.042Z",
+    "product_id": 1,
+    "found": true,
+    "snapshot": {
+      "name": "MacBook Pro 14",
+      "price": 95000,
+      "owner_id": 1,
+      "created_at": "2026-09-21T15:12:52.000Z"
+    },
+    "attributes": {
+      "count": 5,
+      "names": [
+        "color",
+        "ram",
+        "storage",
+        "weight",
+        "warranty"
+      ]
+    },
+    "viewer": {
+      "authenticated": false,
+      "viewer_id": null
+    }
+  }
+]

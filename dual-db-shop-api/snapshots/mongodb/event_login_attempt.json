@@ -1,0 +1,134 @@
+[
+  {
+    "_id": "6ab14974d529d09415ee144e",
+    "event": "login_attempt",
+    "endpoint": "POST /users/login",
+    "timestamp": "2026-09-21T15:12:52.085Z",
+    "durationMs": 48,
+    "credentials": {
+      "email": "olena@shop.com",
+      "email_domain": "shop.com"
+    },
+    "security": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0",
+      "password_field_present": true
+    },
+    "attempt": {
+      "success": true,
+      "reason": null,
+      "token_issued": true,
+      "user_id": 1
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1450",
+    "event": "login_attempt",
+    "endpoint": "POST /users/login",
+    "timestamp": "2026-09-21T15:12:52.193Z",
+    "durationMs": 46,
+    "credentials": {
+      "email": "taras@shop.com",
+      "email_domain": "shop.com"
+    },
+    "security": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0",
+      "password_field_present": true
+    },
+    "attempt": {
+      "success": true,
+      "reason": null,
+      "token_issued": true,
+      "user_id": 2
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1452",
+    "event": "login_attempt",
+    "endpoint": "POST /users/login",
+    "timestamp": "2026-09-21T15:12:52.292Z",
+    "durationMs": 44,
+    "credentials": {
+      "email": "maria@shop.com",
+      "email_domain": "shop.com"
+    },
+    "security": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0",
+      "password_field_present": true
+    },
+    "attempt": {
+      "success": true,
+      "reason": null,
+      "token_issued": true,
+      "user_id": 3
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1454",
+    "event": "login_attempt",
+    "endpoint": "POST /users/login",
+    "timestamp": "2026-09-21T15:12:52.394Z",
+    "durationMs": 45,
+    "credentials": {
+      "email": "ihor@shop.com",
+      "email_domain": "shop.com"
+    },
+    "security": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0",
+      "password_field_present": true
+    },
+    "attempt": {
+      "success": true,
+      "reason": null,
+      "token_issued": true,
+      "user_id": 4
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1456",
+    "event": "login_attempt",
+    "endpoint": "POST /users/login",
+    "timestamp": "2026-09-21T15:12:52.508Z",
+    "durationMs": 53,
+    "credentials": {
+      "email": "sofia@shop.com",
+      "email_domain": "shop.com"
+    },
+    "security": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0",
+      "password_field_present": true
+    },
+    "attempt": {
+      "success": true,
+      "reason": null,
+      "token_issued": true,
+      "user_id": 5
+    }
+  },
+  {
+    "_id": "6ab14975d529d09415ee14a3",
+    "event": "login_attempt",
+    "endpoint": "POST /users/login",
+    "timestamp": "2026-09-21T15:12:53.687Z",
+    "durationMs": 44,
+    "credentials": {
+      "email": "olena@shop.com",
+      "email_domain": "shop.com"
+    },
+    "security": {
+      "ip": "::1",
+      "user_agent": "curl/8.22.0",
+      "password_field_present": true
+    },
+    "attempt": {
+      "success": true,
+      "reason": null,
+      "token_issued": true,
+      "user_id": 1
+    }
+  }
+]

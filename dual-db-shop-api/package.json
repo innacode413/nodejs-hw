@@ -1,0 +1,24 @@
+{
+  "name": "dual-db-shop-api",
+  "version": "1.0.0",
+  "description": "REST API for a simplified online shop: MySQL (Sequelize) for entities, MongoDB for analytics",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node scripts/seed.js",
+    "dump:mysql": "bash scripts/dump.sh",
+    "dump:mongo": "node scripts/exportMongo.js"
+  },
+  "keywords": [],
+  "license": "MIT",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongodb": "^6.18.0",
+    "mysql2": "^3.14.3",
+    "sequelize": "^6.37.7"
+  }
+}

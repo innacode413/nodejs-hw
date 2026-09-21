@@ -1,0 +1,270 @@
+[
+  {
+    "_id": "6ab14974d529d09415ee1457",
+    "event": "product_create_attempt",
+    "endpoint": "POST /products",
+    "timestamp": "2026-09-21T15:12:52.581Z",
+    "durationMs": 16,
+    "outcome": {
+      "status_code": 201,
+      "success": true
+    },
+    "product": {
+      "product_id": 1,
+      "name": "MacBook Pro 14",
+      "name_length": 14,
+      "price": 95000,
+      "currency": "UAH",
+      "description_length": 30
+    },
+    "owner": {
+      "user_id": 1,
+      "email": "olena@shop.com",
+      "was_already_owner": false
+    },
+    "attributes": {
+      "initial_count": 4,
+      "names": [
+        "color",
+        "ram",
+        "storage",
+        "weight"
+      ]
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1458",
+    "event": "product_create_attempt",
+    "endpoint": "POST /products",
+    "timestamp": "2026-09-21T15:12:52.590Z",
+    "durationMs": 6,
+    "outcome": {
+      "status_code": 201,
+      "success": true
+    },
+    "product": {
+      "product_id": 2,
+      "name": "iPhone 15 Pro",
+      "name_length": 13,
+      "price": 52000,
+      "currency": "UAH",
+      "description_length": 19
+    },
+    "owner": {
+      "user_id": 1,
+      "email": "olena@shop.com",
+      "was_already_owner": true
+    },
+    "attributes": {
+      "initial_count": 2,
+      "names": [
+        "color",
+        "storage"
+      ]
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1459",
+    "event": "product_create_attempt",
+    "endpoint": "POST /products",
+    "timestamp": "2026-09-21T15:12:52.603Z",
+    "durationMs": 10,
+    "outcome": {
+      "status_code": 201,
+      "success": true
+    },
+    "product": {
+      "product_id": 3,
+      "name": "Cotton T-Shirt",
+      "name_length": 14,
+      "price": 750,
+      "currency": "UAH",
+      "description_length": 20
+    },
+    "owner": {
+      "user_id": 2,
+      "email": "taras@shop.com",
+      "was_already_owner": false
+    },
+    "attributes": {
+      "initial_count": 3,
+      "names": [
+        "size",
+        "material",
+        "color"
+      ]
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee145a",
+    "event": "product_create_attempt",
+    "endpoint": "POST /products",
+    "timestamp": "2026-09-21T15:12:52.612Z",
+    "durationMs": 6,
+    "outcome": {
+      "status_code": 201,
+      "success": true
+    },
+    "product": {
+      "product_id": 4,
+      "name": "Leather Jacket",
+      "name_length": 14,
+      "price": 6200,
+      "currency": "UAH",
+      "description_length": 22
+    },
+    "owner": {
+      "user_id": 2,
+      "email": "taras@shop.com",
+      "was_already_owner": true
+    },
+    "attributes": {
+      "initial_count": 2,
+      "names": [
+        "size",
+        "material"
+      ]
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee145b",
+    "event": "product_create_attempt",
+    "endpoint": "POST /products",
+    "timestamp": "2026-09-21T15:12:52.623Z",
+    "durationMs": 8,
+    "outcome": {
+      "status_code": 201,
+      "success": true
+    },
+    "product": {
+      "product_id": 5,
+      "name": "Espresso Machine",
+      "name_length": 16,
+      "price": 15400,
+      "currency": "UAH",
+      "description_length": 29
+    },
+    "owner": {
+      "user_id": 3,
+      "email": "maria@shop.com",
+      "was_already_owner": false
+    },
+    "attributes": {
+      "initial_count": 3,
+      "names": [
+        "power",
+        "weight",
+        "pressure"
+      ]
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee145c",
+    "event": "product_create_attempt",
+    "endpoint": "POST /products",
+    "timestamp": "2026-09-21T15:12:52.629Z",
+    "durationMs": 5,
+    "outcome": {
+      "status_code": 201,
+      "success": true
+    },
+    "product": {
+      "product_id": 6,
+      "name": "Ceramic Mug Set",
+      "name_length": 15,
+      "price": 890,
+      "currency": "UAH",
+      "description_length": 16
+    },
+    "owner": {
+      "user_id": 3,
+      "email": "maria@shop.com",
+      "was_already_owner": true
+    },
+    "attributes": {
+      "initial_count": 2,
+      "names": [
+        "color",
+        "volume"
+      ]
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee145d",
+    "event": "product_create_attempt",
+    "endpoint": "POST /products",
+    "timestamp": "2026-09-21T15:12:52.639Z",
+    "durationMs": 7,
+    "outcome": {
+      "status_code": 201,
+      "success": true
+    },
+    "product": {
+      "product_id": 7,
+      "name": "Road Bike Helmet",
+      "name_length": 16,
+      "price": 2350,
+      "currency": "UAH",
+      "description_length": 26
+    },
+    "owner": {
+      "user_id": 4,
+      "email": "ihor@shop.com",
+      "was_already_owner": false
+    },
+    "attributes": {
+      "initial_count": 3,
+      "names": [
+        "size",
+        "color",
+        "weight"
+      ]
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee145f",
+    "event": "product_create_attempt",
+    "endpoint": "POST /products",
+    "timestamp": "2026-09-21T15:12:52.653Z",
+    "durationMs": 0,
+    "outcome": {
+      "status_code": 401,
+      "success": false
+    },
+    "product": {
+      "rejected_name": "Hack"
+    },
+    "owner": {
+      "user_id": null,
+      "email": null,
+      "was_already_owner": false
+    },
+    "attributes": {
+      "initial_count": 0,
+      "names": []
+    }
+  },
+  {
+    "_id": "6ab14975d529d09415ee14a4",
+    "event": "product_create_attempt",
+    "endpoint": "POST /products",
+    "timestamp": "2026-09-21T15:12:53.699Z",
+    "durationMs": 0,
+    "outcome": {
+      "status_code": 401,
+      "success": false
+    },
+    "product": {
+      "rejected_name": "x"
+    },
+    "owner": {
+      "user_id": null,
+      "email": null,
+      "was_already_owner": false
+    },
+    "attributes": {
+      "initial_count": 0,
+      "names": []
+    }
+  }
+]

@@ -1,0 +1,117 @@
+[
+  {
+    "_id": "6ab14974d529d09415ee145e",
+    "event": "attribute_add_attempt",
+    "endpoint": "POST /products/:id/attributes",
+    "timestamp": "2026-09-21T15:12:52.646Z",
+    "outcome": {
+      "status_code": 201,
+      "success": true
+    },
+    "product_id": 2,
+    "attribute": {
+      "attribute_id": 20,
+      "name": "battery_health",
+      "value": "98%",
+      "value_length": 3
+    },
+    "owner": {
+      "user_id": 1
+    },
+    "collection_state": {
+      "total_after_insert": 3
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1460",
+    "event": "attribute_add_attempt",
+    "endpoint": "POST /products/:id/attributes",
+    "timestamp": "2026-09-21T15:12:52.658Z",
+    "outcome": {
+      "status_code": 201,
+      "success": true
+    },
+    "product_id": 1,
+    "attribute": {
+      "attribute_id": 21,
+      "name": "warranty",
+      "value": "24 months",
+      "value_length": 9
+    },
+    "owner": {
+      "user_id": 1
+    },
+    "collection_state": {
+      "total_after_insert": 5
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1461",
+    "event": "attribute_add_attempt",
+    "endpoint": "POST /products/:id/attributes",
+    "timestamp": "2026-09-21T15:12:52.664Z",
+    "outcome": {
+      "status_code": 201,
+      "success": true
+    },
+    "product_id": 3,
+    "attribute": {
+      "attribute_id": 22,
+      "name": "fit",
+      "value": "regular",
+      "value_length": 7
+    },
+    "owner": {
+      "user_id": 2
+    },
+    "collection_state": {
+      "total_after_insert": 4
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1462",
+    "event": "attribute_add_attempt",
+    "endpoint": "POST /products/:id/attributes",
+    "timestamp": "2026-09-21T15:12:52.669Z",
+    "outcome": {
+      "status_code": 201,
+      "success": true
+    },
+    "product_id": 5,
+    "attribute": {
+      "attribute_id": 23,
+      "name": "material",
+      "value": "stainless steel",
+      "value_length": 15
+    },
+    "owner": {
+      "user_id": 3
+    },
+    "collection_state": {
+      "total_after_insert": 4
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1463",
+    "event": "attribute_add_attempt",
+    "endpoint": "POST /products/:id/attributes",
+    "timestamp": "2026-09-21T15:12:52.674Z",
+    "outcome": {
+      "status_code": 201,
+      "success": true
+    },
+    "product_id": 6,
+    "attribute": {
+      "attribute_id": 24,
+      "name": "dishwasher_safe",
+      "value": "yes",
+      "value_length": 3
+    },
+    "owner": {
+      "user_id": 3
+    },
+    "collection_state": {
+      "total_after_insert": 3
+    }
+  }
+]

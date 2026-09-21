@@ -1,0 +1,148 @@
+[
+  {
+    "_id": "6ab14975d529d09415ee1498",
+    "event": "product_updated",
+    "endpoint": "PUT /products/:id",
+    "timestamp": "2026-09-21T15:12:53.079Z",
+    "product_id": 3,
+    "authorization": {
+      "is_owner": true,
+      "status_code": 200
+    },
+    "changes": {
+      "fields": [
+        "price"
+      ],
+      "before": {
+        "name": "Cotton T-Shirt",
+        "description": "Basic unisex t-shirt",
+        "price": 750
+      },
+      "after": {
+        "name": "Cotton T-Shirt",
+        "description": "Basic unisex t-shirt",
+        "price": 690
+      }
+    },
+    "owner": {
+      "user_id": 2
+    }
+  },
+  {
+    "_id": "6ab14975d529d09415ee1499",
+    "event": "product_updated",
+    "endpoint": "PUT /products/:id",
+    "timestamp": "2026-09-21T15:12:53.085Z",
+    "product_id": 3,
+    "authorization": {
+      "is_owner": true,
+      "status_code": 200
+    },
+    "changes": {
+      "fields": [
+        "description"
+      ],
+      "before": {
+        "name": "Cotton T-Shirt",
+        "description": "Basic unisex t-shirt",
+        "price": 690
+      },
+      "after": {
+        "name": "Cotton T-Shirt",
+        "description": "Basic unisex t-shirt, updated price",
+        "price": 690
+      }
+    },
+    "owner": {
+      "user_id": 2
+    }
+  },
+  {
+    "_id": "6ab14975d529d09415ee149a",
+    "event": "product_updated",
+    "endpoint": "PUT /products/:id",
+    "timestamp": "2026-09-21T15:12:53.091Z",
+    "product_id": 1,
+    "authorization": {
+      "is_owner": true,
+      "status_code": 200
+    },
+    "changes": {
+      "fields": [
+        "description",
+        "price"
+      ],
+      "before": {
+        "name": "MacBook Pro 14",
+        "description": "Apple laptop, M3 Pro, 18GB RAM",
+        "price": 95000
+      },
+      "after": {
+        "name": "MacBook Pro 14",
+        "description": "Apple laptop, M3 Pro, price drop",
+        "price": 92500
+      }
+    },
+    "owner": {
+      "user_id": 1
+    }
+  },
+  {
+    "_id": "6ab14975d529d09415ee149b",
+    "event": "product_updated",
+    "endpoint": "PUT /products/:id",
+    "timestamp": "2026-09-21T15:12:53.095Z",
+    "product_id": 5,
+    "authorization": {
+      "is_owner": true,
+      "status_code": 200
+    },
+    "changes": {
+      "fields": [
+        "price"
+      ],
+      "before": {
+        "name": "Espresso Machine",
+        "description": "Semi-automatic coffee machine",
+        "price": 15400
+      },
+      "after": {
+        "name": "Espresso Machine",
+        "description": "Semi-automatic coffee machine",
+        "price": 14900
+      }
+    },
+    "owner": {
+      "user_id": 3
+    }
+  },
+  {
+    "_id": "6ab14975d529d09415ee149c",
+    "event": "product_updated",
+    "endpoint": "PUT /products/:id",
+    "timestamp": "2026-09-21T15:12:53.100Z",
+    "product_id": 4,
+    "authorization": {
+      "is_owner": true,
+      "status_code": 200
+    },
+    "changes": {
+      "fields": [
+        "description"
+      ],
+      "before": {
+        "name": "Leather Jacket",
+        "description": "Genuine leather jacket",
+        "price": 6200
+      },
+      "after": {
+        "name": "Leather Jacket",
+        "description": "Genuine leather jacket, size M",
+        "price": 6200
+      }
+    },
+    "owner": {
+      "user_id": 2
+    }
+  }
+]

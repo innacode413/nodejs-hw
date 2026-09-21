@@ -1,0 +1,42 @@
+[
+  {
+    "_id": "6ab14975d529d09415ee14a0",
+    "event": "settings_read",
+    "endpoint": "GET /users/:id/settings",
+    "timestamp": "2026-09-21T15:12:53.121Z",
+    "target_user_id": 1,
+    "requester": {
+      "user_id": 1,
+      "is_same_user": true
+    },
+    "settings_shape": {
+      "keys": [
+        "language",
+        "theme",
+        "currency",
+        "notifications",
+        "timezone"
+      ],
+      "key_count": 5
+    }
+  },
+  {
+    "_id": "6ab14975d529d09415ee14a2",
+    "event": "settings_read",
+    "endpoint": "GET /users/:id/settings",
+    "timestamp": "2026-09-21T15:12:53.129Z",
+    "target_user_id": 2,
+    "requester": {
+      "user_id": 2,
+      "is_same_user": true
+    },
+    "settings_shape": {
+      "keys": [
+        "language",
+        "currency",
+        "density"
+      ],
+      "key_count": 3
+    }
+  }
+]

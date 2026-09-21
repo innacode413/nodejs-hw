@@ -1,0 +1,796 @@
+[
+  {
+    "_id": "6ab14974d529d09415ee1464",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.685Z",
+    "filters": {
+      "owner_id": null,
+      "search": null,
+      "min_price": null,
+      "max_price": null
+    },
+    "pagination": {
+      "limit": 3,
+      "offset": 0
+    },
+    "result": {
+      "count": 3,
+      "total_available": 7,
+      "price_range": {
+        "min": 750,
+        "max": 95000
+      }
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1465",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.688Z",
+    "filters": {
+      "owner_id": 1,
+      "search": null,
+      "min_price": null,
+      "max_price": null
+    },
+    "pagination": {
+      "limit": 20,
+      "offset": 0
+    },
+    "result": {
+      "count": 2,
+      "total_available": 2,
+      "price_range": {
+        "min": 52000,
+        "max": 95000
+      }
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1466",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.692Z",
+    "filters": {
+      "owner_id": null,
+      "search": null,
+      "min_price": 500,
+      "max_price": 60000
+    },
+    "pagination": {
+      "limit": 20,
+      "offset": 0
+    },
+    "result": {
+      "count": 6,
+      "total_available": 6,
+      "price_range": {
+        "min": 750,
+        "max": 52000
+      }
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1467",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.696Z",
+    "filters": {
+      "owner_id": null,
+      "search": "Pro",
+      "min_price": null,
+      "max_price": null
+    },
+    "pagination": {
+      "limit": 20,
+      "offset": 0
+    },
+    "result": {
+      "count": 2,
+      "total_available": 2,
+      "price_range": {
+        "min": 52000,
+        "max": 95000
+      }
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee146b",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.739Z",
+    "filters": {
+      "owner_id": null,
+      "search": null,
+      "min_price": null,
+      "max_price": null
+    },
+    "pagination": {
+      "limit": 3,
+      "offset": 3
+    },
+    "result": {
+      "count": 3,
+      "total_available": 7,
+      "price_range": {
+        "min": 890,
+        "max": 15400
+      }
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee146c",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.742Z",
+    "filters": {
+      "owner_id": 2,
+      "search": null,
+      "min_price": null,
+      "max_price": null
+    },
+    "pagination": {
+      "limit": 20,
+      "offset": 0
+    },
+    "result": {
+      "count": 2,
+      "total_available": 2,
+      "price_range": {
+        "min": 750,
+        "max": 6200
+      }
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee146d",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.745Z",
+    "filters": {
+      "owner_id": null,
+      "search": null,
+      "min_price": 500,
+      "max_price": 60000
+    },
+    "pagination": {
+      "limit": 20,
+      "offset": 0
+    },
+    "result": {
+      "count": 6,
+      "total_available": 6,
+      "price_range": {
+        "min": 750,
+        "max": 52000
+      }
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1471",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.782Z",
+    "filters": {
+      "owner_id": null,
+      "search": null,
+      "min_price": null,
+      "max_price": null
+    },
+    "pagination": {
+      "limit": 3,
+      "offset": 6
+    },
+    "result": {
+      "count": 1,
+      "total_available": 7,
+      "price_range": {
+        "min": 2350,
+        "max": 2350
+      }
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1472",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.786Z",
+    "filters": {
+      "owner_id": 3,
+      "search": null,
+      "min_price": null,
+      "max_price": null
+    },
+    "pagination": {
+      "limit": 20,
+      "offset": 0
+    },
+    "result": {
+      "count": 2,
+      "total_available": 2,
+      "price_range": {
+        "min": 890,
+        "max": 15400
+      }
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1473",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.790Z",
+    "filters": {
+      "owner_id": null,
+      "search": null,
+      "min_price": 500,
+      "max_price": 60000
+    },
+    "pagination": {
+      "limit": 20,
+      "offset": 0
+    },
+    "result": {
+      "count": 6,
+      "total_available": 6,
+      "price_range": {
+        "min": 750,
+        "max": 52000
+      }
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1474",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.793Z",
+    "filters": {
+      "owner_id": null,
+      "search": "Pro",
+      "min_price": null,
+      "max_price": null
+    },
+    "pagination": {
+      "limit": 20,
+      "offset": 0
+    },
+    "result": {
+      "count": 2,
+      "total_available": 2,
+      "price_range": {
+        "min": 52000,
+        "max": 95000
+      }
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1478",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.833Z",
+    "filters": {
+      "owner_id": null,
+      "search": null,
+      "min_price": null,
+      "max_price": null
+    },
+    "pagination": {
+      "limit": 3,
+      "offset": 9
+    },
+    "result": {
+      "count": 0,
+      "total_available": 7,
+      "price_range": null
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1479",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.836Z",
+    "filters": {
+      "owner_id": 4,
+      "search": null,
+      "min_price": null,
+      "max_price": null
+    },
+    "pagination": {
+      "limit": 20,
+      "offset": 0
+    },
+    "result": {
+      "count": 1,
+      "total_available": 1,
+      "price_range": {
+        "min": 2350,
+        "max": 2350
+      }
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee147a",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.840Z",
+    "filters": {
+      "owner_id": null,
+      "search": null,
+      "min_price": 500,
+      "max_price": 60000
+    },
+    "pagination": {
+      "limit": 20,
+      "offset": 0
+    },
+    "result": {
+      "count": 6,
+      "total_available": 6,
+      "price_range": {
+        "min": 750,
+        "max": 52000
+      }
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee147e",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.880Z",
+    "filters": {
+      "owner_id": null,
+      "search": null,
+      "min_price": null,
+      "max_price": null
+    },
+    "pagination": {
+      "limit": 3,
+      "offset": 12
+    },
+    "result": {
+      "count": 0,
+      "total_available": 7,
+      "price_range": null
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee147f",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.884Z",
+    "filters": {
+      "owner_id": 5,
+      "search": null,
+      "min_price": null,
+      "max_price": null
+    },
+    "pagination": {
+      "limit": 20,
+      "offset": 0
+    },
+    "result": {
+      "count": 0,
+      "total_available": 0,
+      "price_range": null
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1480",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.888Z",
+    "filters": {
+      "owner_id": null,
+      "search": null,
+      "min_price": 500,
+      "max_price": 60000
+    },
+    "pagination": {
+      "limit": 20,
+      "offset": 0
+    },
+    "result": {
+      "count": 6,
+      "total_available": 6,
+      "price_range": {
+        "min": 750,
+        "max": 52000
+      }
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1481",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.892Z",
+    "filters": {
+      "owner_id": null,
+      "search": "Pro",
+      "min_price": null,
+      "max_price": null
+    },
+    "pagination": {
+      "limit": 20,
+      "offset": 0
+    },
+    "result": {
+      "count": 2,
+      "total_available": 2,
+      "price_range": {
+        "min": 52000,
+        "max": 95000
+      }
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1485",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.933Z",
+    "filters": {
+      "owner_id": null,
+      "search": null,
+      "min_price": null,
+      "max_price": null
+    },
+    "pagination": {
+      "limit": 3,
+      "offset": 15
+    },
+    "result": {
+      "count": 0,
+      "total_available": 7,
+      "price_range": null
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1486",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.935Z",
+    "filters": {
+      "owner_id": 1,
+      "search": null,
+      "min_price": null,
+      "max_price": null
+    },
+    "pagination": {
+      "limit": 20,
+      "offset": 0
+    },
+    "result": {
+      "count": 2,
+      "total_available": 2,
+      "price_range": {
+        "min": 52000,
+        "max": 95000
+      }
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1487",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.939Z",
+    "filters": {
+      "owner_id": null,
+      "search": null,
+      "min_price": 500,
+      "max_price": 60000
+    },
+    "pagination": {
+      "limit": 20,
+      "offset": 0
+    },
+    "result": {
+      "count": 6,
+      "total_available": 6,
+      "price_range": {
+        "min": 750,
+        "max": 52000
+      }
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee148b",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.978Z",
+    "filters": {
+      "owner_id": null,
+      "search": null,
+      "min_price": null,
+      "max_price": null
+    },
+    "pagination": {
+      "limit": 3,
+      "offset": 18
+    },
+    "result": {
+      "count": 0,
+      "total_available": 7,
+      "price_range": null
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee148c",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.982Z",
+    "filters": {
+      "owner_id": 2,
+      "search": null,
+      "min_price": null,
+      "max_price": null
+    },
+    "pagination": {
+      "limit": 20,
+      "offset": 0
+    },
+    "result": {
+      "count": 2,
+      "total_available": 2,
+      "price_range": {
+        "min": 750,
+        "max": 6200
+      }
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee148d",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.986Z",
+    "filters": {
+      "owner_id": null,
+      "search": null,
+      "min_price": 500,
+      "max_price": 60000
+    },
+    "pagination": {
+      "limit": 20,
+      "offset": 0
+    },
+    "result": {
+      "count": 6,
+      "total_available": 6,
+      "price_range": {
+        "min": 750,
+        "max": 52000
+      }
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee148e",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:52.990Z",
+    "filters": {
+      "owner_id": null,
+      "search": "Pro",
+      "min_price": null,
+      "max_price": null
+    },
+    "pagination": {
+      "limit": 20,
+      "offset": 0
+    },
+    "result": {
+      "count": 2,
+      "total_available": 2,
+      "price_range": {
+        "min": 52000,
+        "max": 95000
+      }
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14975d529d09415ee1492",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:53.029Z",
+    "filters": {
+      "owner_id": null,
+      "search": null,
+      "min_price": null,
+      "max_price": null
+    },
+    "pagination": {
+      "limit": 3,
+      "offset": 21
+    },
+    "result": {
+      "count": 0,
+      "total_available": 7,
+      "price_range": null
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14975d529d09415ee1493",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:53.034Z",
+    "filters": {
+      "owner_id": 3,
+      "search": null,
+      "min_price": null,
+      "max_price": null
+    },
+    "pagination": {
+      "limit": 20,
+      "offset": 0
+    },
+    "result": {
+      "count": 2,
+      "total_available": 2,
+      "price_range": {
+        "min": 890,
+        "max": 15400
+      }
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14975d529d09415ee1494",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:53.038Z",
+    "filters": {
+      "owner_id": null,
+      "search": null,
+      "min_price": 500,
+      "max_price": 60000
+    },
+    "pagination": {
+      "limit": 20,
+      "offset": 0
+    },
+    "result": {
+      "count": 6,
+      "total_available": 6,
+      "price_range": {
+        "min": 750,
+        "max": 52000
+      }
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0"
+    }
+  },
+  {
+    "_id": "6ab14975d529d09415ee14a5",
+    "event": "product_list_viewed",
+    "endpoint": "GET /products",
+    "timestamp": "2026-09-21T15:12:53.707Z",
+    "filters": {
+      "owner_id": null,
+      "search": null,
+      "min_price": null,
+      "max_price": null
+    },
+    "pagination": {
+      "limit": 2,
+      "offset": 0
+    },
+    "result": {
+      "count": 2,
+      "total_available": 6,
+      "price_range": {
+        "min": 52000,
+        "max": 92500
+      }
+    },
+    "client": {
+      "ip": "::1",
+      "user_agent": "curl/8.22.0"
+    }
+  }
+]

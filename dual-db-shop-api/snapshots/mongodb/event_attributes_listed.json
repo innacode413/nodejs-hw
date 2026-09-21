@@ -1,0 +1,300 @@
+[
+  {
+    "_id": "6ab14974d529d09415ee1469",
+    "event": "attributes_listed",
+    "endpoint": "GET /products/:id/attributes",
+    "timestamp": "2026-09-21T15:12:52.705Z",
+    "product_id": 1,
+    "found_product": true,
+    "result": {
+      "count": 5,
+      "names": [
+        "color",
+        "ram",
+        "storage",
+        "weight",
+        "warranty"
+      ]
+    },
+    "grouped_by_name": {
+      "color": [
+        "space black"
+      ],
+      "ram": [
+        "18GB"
+      ],
+      "storage": [
+        "512GB SSD"
+      ],
+      "weight": [
+        "1.6kg"
+      ],
+      "warranty": [
+        "24 months"
+      ]
+    },
+    "viewer": {
+      "authenticated": false
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee146f",
+    "event": "attributes_listed",
+    "endpoint": "GET /products/:id/attributes",
+    "timestamp": "2026-09-21T15:12:52.751Z",
+    "product_id": 2,
+    "found_product": true,
+    "result": {
+      "count": 3,
+      "names": [
+        "color",
+        "storage",
+        "battery_health"
+      ]
+    },
+    "grouped_by_name": {
+      "color": [
+        "natural titanium"
+      ],
+      "storage": [
+        "256GB"
+      ],
+      "battery_health": [
+        "98%"
+      ]
+    },
+    "viewer": {
+      "authenticated": false
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1476",
+    "event": "attributes_listed",
+    "endpoint": "GET /products/:id/attributes",
+    "timestamp": "2026-09-21T15:12:52.800Z",
+    "product_id": 3,
+    "found_product": true,
+    "result": {
+      "count": 4,
+      "names": [
+        "size",
+        "material",
+        "color",
+        "fit"
+      ]
+    },
+    "grouped_by_name": {
+      "size": [
+        "L"
+      ],
+      "material": [
+        "100% cotton"
+      ],
+      "color": [
+        "white"
+      ],
+      "fit": [
+        "regular"
+      ]
+    },
+    "viewer": {
+      "authenticated": false
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee147c",
+    "event": "attributes_listed",
+    "endpoint": "GET /products/:id/attributes",
+    "timestamp": "2026-09-21T15:12:52.847Z",
+    "product_id": 4,
+    "found_product": true,
+    "result": {
+      "count": 2,
+      "names": [
+        "size",
+        "material"
+      ]
+    },
+    "grouped_by_name": {
+      "size": [
+        "M"
+      ],
+      "material": [
+        "leather"
+      ]
+    },
+    "viewer": {
+      "authenticated": false
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1483",
+    "event": "attributes_listed",
+    "endpoint": "GET /products/:id/attributes",
+    "timestamp": "2026-09-21T15:12:52.899Z",
+    "product_id": 5,
+    "found_product": true,
+    "result": {
+      "count": 4,
+      "names": [
+        "power",
+        "weight",
+        "pressure",
+        "material"
+      ]
+    },
+    "grouped_by_name": {
+      "power": [
+        "1350W"
+      ],
+      "weight": [
+        "4.4kg"
+      ],
+      "pressure": [
+        "15 bar"
+      ],
+      "material": [
+        "stainless steel"
+      ]
+    },
+    "viewer": {
+      "authenticated": false
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1489",
+    "event": "attributes_listed",
+    "endpoint": "GET /products/:id/attributes",
+    "timestamp": "2026-09-21T15:12:52.945Z",
+    "product_id": 6,
+    "found_product": true,
+    "result": {
+      "count": 3,
+      "names": [
+        "color",
+        "volume",
+        "dishwasher_safe"
+      ]
+    },
+    "grouped_by_name": {
+      "color": [
+        "grey"
+      ],
+      "volume": [
+        "350ml"
+      ],
+      "dishwasher_safe": [
+        "yes"
+      ]
+    },
+    "viewer": {
+      "authenticated": false
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1490",
+    "event": "attributes_listed",
+    "endpoint": "GET /products/:id/attributes",
+    "timestamp": "2026-09-21T15:12:52.996Z",
+    "product_id": 7,
+    "found_product": true,
+    "result": {
+      "count": 3,
+      "names": [
+        "size",
+        "color",
+        "weight"
+      ]
+    },
+    "grouped_by_name": {
+      "size": [
+        "55-58cm"
+      ],
+      "color": [
+        "red"
+      ],
+      "weight": [
+        "260g"
+      ]
+    },
+    "viewer": {
+      "authenticated": false
+    }
+  },
+  {
+    "_id": "6ab14975d529d09415ee1496",
+    "event": "attributes_listed",
+    "endpoint": "GET /products/:id/attributes",
+    "timestamp": "2026-09-21T15:12:53.045Z",
+    "product_id": 1,
+    "found_product": true,
+    "result": {
+      "count": 5,
+      "names": [
+        "color",
+        "ram",
+        "storage",
+        "weight",
+        "warranty"
+      ]
+    },
+    "grouped_by_name": {
+      "color": [
+        "space black"
+      ],
+      "ram": [
+        "18GB"
+      ],
+      "storage": [
+        "512GB SSD"
+      ],
+      "weight": [
+        "1.6kg"
+      ],
+      "warranty": [
+        "24 months"
+      ]
+    },
+    "viewer": {
+      "authenticated": false
+    }
+  },
+  {
+    "_id": "6ab14975d529d09415ee14a6",
+    "event": "attributes_listed",
+    "endpoint": "GET /products/:id/attributes",
+    "timestamp": "2026-09-21T15:12:53.732Z",
+    "product_id": 1,
+    "found_product": true,
+    "result": {
+      "count": 5,
+      "names": [
+        "color",
+        "ram",
+        "storage",
+        "weight",
+        "warranty"
+      ]
+    },
+    "grouped_by_name": {
+      "color": [
+        "space black"
+      ],
+      "ram": [
+        "18GB"
+      ],
+      "storage": [
+        "512GB SSD"
+      ],
+      "weight": [
+        "1.6kg"
+      ],
+      "warranty": [
+        "24 months"
+      ]
+    },
+    "viewer": {
+      "authenticated": false
+    }
+  }
+]

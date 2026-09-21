@@ -1,0 +1,21 @@
+[
+  {
+    "_id": "6ab14975d529d09415ee149d",
+    "event": "product_deleted",
+    "endpoint": "DELETE /products/:id",
+    "timestamp": "2026-09-21T15:12:53.107Z",
+    "product_id": 7,
+    "authorization": {
+      "is_owner": true,
+      "status_code": 200
+    },
+    "removed": {
+      "name": "Road Bike Helmet",
+      "price": 2350,
+      "lifetime_hours": 0
+    },
+    "cascade": {
+      "attributes_removed": 3
+    }
+  }
+]

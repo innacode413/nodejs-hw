@@ -1,0 +1,84 @@
+[
+  {
+    "_id": "6ab14975d529d09415ee149e",
+    "event": "settings_updated",
+    "endpoint": "PUT /users/:id/settings",
+    "timestamp": "2026-09-21T15:12:53.112Z",
+    "target_user_id": 1,
+    "requester": {
+      "user_id": 1,
+      "is_same_user": true
+    },
+    "patch": {
+      "keys": [
+        "language",
+        "theme",
+        "currency",
+        "notifications"
+      ]
+    },
+    "merged": {
+      "keys": [
+        "language",
+        "theme",
+        "currency",
+        "notifications"
+      ],
+      "key_count": 4
+    }
+  },
+  {
+    "_id": "6ab14975d529d09415ee149f",
+    "event": "settings_updated",
+    "endpoint": "PUT /users/:id/settings",
+    "timestamp": "2026-09-21T15:12:53.118Z",
+    "target_user_id": 1,
+    "requester": {
+      "user_id": 1,
+      "is_same_user": true
+    },
+    "patch": {
+      "keys": [
+        "theme",
+        "timezone",
+        "notifications"
+      ]
+    },
+    "merged": {
+      "keys": [
+        "language",
+        "theme",
+        "currency",
+        "notifications",
+        "timezone"
+      ],
+      "key_count": 5
+    }
+  },
+  {
+    "_id": "6ab14975d529d09415ee14a1",
+    "event": "settings_updated",
+    "endpoint": "PUT /users/:id/settings",
+    "timestamp": "2026-09-21T15:12:53.126Z",
+    "target_user_id": 2,
+    "requester": {
+      "user_id": 2,
+      "is_same_user": true
+    },
+    "patch": {
+      "keys": [
+        "language",
+        "currency",
+        "density"
+      ]
+    },
+    "merged": {
+      "keys": [
+        "language",
+        "currency",
+        "density"
+      ],
+      "key_count": 3
+    }
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "_id": "6ab14974d529d09415ee144d",
+    "event": "user_registered",
+    "endpoint": "POST /users/register",
+    "timestamp": "2026-09-21T15:12:52.030Z",
+    "durationMs": 61,
+    "account": {
+      "user_id": 1,
+      "email": "olena@shop.com",
+      "is_owner": false
+    },
+    "registration": {
+      "email_domain": "shop.com",
+      "has_initial_settings": true
+    },
+    "request_meta": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0",
+      "body_keys": [
+        "email",
+        "password"
+      ]
+    },
+    "outcome": {
+      "status_code": 201,
+      "success": true
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee144f",
+    "event": "user_registered",
+    "endpoint": "POST /users/register",
+    "timestamp": "2026-09-21T15:12:52.138Z",
+    "durationMs": 51,
+    "account": {
+      "user_id": 2,
+      "email": "taras@shop.com",
+      "is_owner": false
+    },
+    "registration": {
+      "email_domain": "shop.com",
+      "has_initial_settings": true
+    },
+    "request_meta": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0",
+      "body_keys": [
+        "email",
+        "password"
+      ]
+    },
+    "outcome": {
+      "status_code": 201,
+      "success": true
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1451",
+    "event": "user_registered",
+    "endpoint": "POST /users/register",
+    "timestamp": "2026-09-21T15:12:52.244Z",
+    "durationMs": 47,
+    "account": {
+      "user_id": 3,
+      "email": "maria@shop.com",
+      "is_owner": false
+    },
+    "registration": {
+      "email_domain": "shop.com",
+      "has_initial_settings": true
+    },
+    "request_meta": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0",
+      "body_keys": [
+        "email",
+        "password"
+      ]
+    },
+    "outcome": {
+      "status_code": 201,
+      "success": true
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1453",
+    "event": "user_registered",
+    "endpoint": "POST /users/register",
+    "timestamp": "2026-09-21T15:12:52.345Z",
+    "durationMs": 50,
+    "account": {
+      "user_id": 4,
+      "email": "ihor@shop.com",
+      "is_owner": false
+    },
+    "registration": {
+      "email_domain": "shop.com",
+      "has_initial_settings": true
+    },
+    "request_meta": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0",
+      "body_keys": [
+        "email",
+        "password"
+      ]
+    },
+    "outcome": {
+      "status_code": 201,
+      "success": true
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1455",
+    "event": "user_registered",
+    "endpoint": "POST /users/register",
+    "timestamp": "2026-09-21T15:12:52.451Z",
+    "durationMs": 53,
+    "account": {
+      "user_id": 5,
+      "email": "sofia@shop.com",
+      "is_owner": false
+    },
+    "registration": {
+      "email_domain": "shop.com",
+      "has_initial_settings": true
+    },
+    "request_meta": {
+      "ip": "::1",
+      "user_agent": "seed-script/1.0",
+      "body_keys": [
+        "email",
+        "password"
+      ]
+    },
+    "outcome": {
+      "status_code": 201,
+      "success": true
+    }
+  }
+]

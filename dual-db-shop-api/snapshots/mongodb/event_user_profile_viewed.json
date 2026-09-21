@@ -1,0 +1,218 @@
+[
+  {
+    "_id": "6ab14974d529d09415ee146a",
+    "event": "user_profile_viewed",
+    "endpoint": "GET /users/:id",
+    "timestamp": "2026-09-21T15:12:52.709Z",
+    "viewer": {
+      "authenticated": false,
+      "viewer_id": null
+    },
+    "target": {
+      "requested_id": 1,
+      "found": true,
+      "is_owner": true
+    },
+    "profile": {
+      "email": "olena@shop.com",
+      "email_domain": "shop.com",
+      "products_count": 2,
+      "member_since_days": 0
+    },
+    "outcome": {
+      "status_code": 200
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1470",
+    "event": "user_profile_viewed",
+    "endpoint": "GET /users/:id",
+    "timestamp": "2026-09-21T15:12:52.753Z",
+    "viewer": {
+      "authenticated": false,
+      "viewer_id": null
+    },
+    "target": {
+      "requested_id": 2,
+      "found": true,
+      "is_owner": true
+    },
+    "profile": {
+      "email": "taras@shop.com",
+      "email_domain": "shop.com",
+      "products_count": 2,
+      "member_since_days": 0
+    },
+    "outcome": {
+      "status_code": 200
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1477",
+    "event": "user_profile_viewed",
+    "endpoint": "GET /users/:id",
+    "timestamp": "2026-09-21T15:12:52.803Z",
+    "viewer": {
+      "authenticated": false,
+      "viewer_id": null
+    },
+    "target": {
+      "requested_id": 3,
+      "found": true,
+      "is_owner": true
+    },
+    "profile": {
+      "email": "maria@shop.com",
+      "email_domain": "shop.com",
+      "products_count": 2,
+      "member_since_days": 0
+    },
+    "outcome": {
+      "status_code": 200
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee147d",
+    "event": "user_profile_viewed",
+    "endpoint": "GET /users/:id",
+    "timestamp": "2026-09-21T15:12:52.850Z",
+    "viewer": {
+      "authenticated": false,
+      "viewer_id": null
+    },
+    "target": {
+      "requested_id": 4,
+      "found": true,
+      "is_owner": true
+    },
+    "profile": {
+      "email": "ihor@shop.com",
+      "email_domain": "shop.com",
+      "products_count": 1,
+      "member_since_days": 0
+    },
+    "outcome": {
+      "status_code": 200
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee1484",
+    "event": "user_profile_viewed",
+    "endpoint": "GET /users/:id",
+    "timestamp": "2026-09-21T15:12:52.903Z",
+    "viewer": {
+      "authenticated": false,
+      "viewer_id": null
+    },
+    "target": {
+      "requested_id": 5,
+      "found": true,
+      "is_owner": false
+    },
+    "profile": {
+      "email": "sofia@shop.com",
+      "email_domain": "shop.com",
+      "products_count": 0,
+      "member_since_days": 0
+    },
+    "outcome": {
+      "status_code": 200
+    }
+  },
+  {
+    "_id": "6ab14974d529d09415ee148a",
+    "event": "user_profile_viewed",
+    "endpoint": "GET /users/:id",
+    "timestamp": "2026-09-21T15:12:52.949Z",
+    "viewer": {
+      "authenticated": false,
+      "viewer_id": null
+    },
+    "target": {
+      "requested_id": 1,
+      "found": true,
+      "is_owner": true
+    },
+    "profile": {
+      "email": "olena@shop.com",
+      "email_domain": "shop.com",
+      "products_count": 2,
+      "member_since_days": 0
+    },
+    "outcome": {
+      "status_code": 200
+    }
+  },
+  {
+    "_id": "6ab14975d529d09415ee1491",
+    "event": "user_profile_viewed",
+    "endpoint": "GET /users/:id",
+    "timestamp": "2026-09-21T15:12:53.000Z",
+    "viewer": {
+      "authenticated": false,
+      "viewer_id": null
+    },
+    "target": {
+      "requested_id": 2,
+      "found": true,
+      "is_owner": true
+    },
+    "profile": {
+      "email": "taras@shop.com",
+      "email_domain": "shop.com",
+      "products_count": 2,
+      "member_since_days": 0
+    },
+    "outcome": {
+      "status_code": 200
+    }
+  },
+  {
+    "_id": "6ab14975d529d09415ee1497",
+    "event": "user_profile_viewed",
+    "endpoint": "GET /users/:id",
+    "timestamp": "2026-09-21T15:12:53.049Z",
+    "viewer": {
+      "authenticated": false,
+      "viewer_id": null
+    },
+    "target": {
+      "requested_id": 3,
+      "found": true,
+      "is_owner": true
+    },
+    "profile": {
+      "email": "maria@shop.com",
+      "email_domain": "shop.com",
+      "products_count": 2,
+      "member_since_days": 0
+    },
+    "outcome": {
+      "status_code": 200
+    }
+  },
+  {
+    "_id": "6ab14975d529d09415ee14a7",
+    "event": "user_profile_viewed",
+    "endpoint": "GET /users/:id",
+    "timestamp": "2026-09-21T15:12:53.756Z",
+    "viewer": {
+      "authenticated": false,
+      "viewer_id": null
+    },
+    "target": {
+      "requested_id": 1,
+      "found": true,
+      "is_owner": true
+    },
+    "profile": {
+      "email": "olena@shop.com",
+      "email_domain": "shop.com",
+      "products_count": 2,
+      "member_since_days": 0
+    },
+    "outcome": {
+      "status_code": 200
+    }
+  }
+]
